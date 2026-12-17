@@ -1,0 +1,199 @@
+======================================================================
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+Candidate : Soundarya
+Date      : 2026-12-17 19:47:45
+Questions : 1
+======================================================================
+
+
+--- Question 1 [Python] ---
+Q: Explain the difference between list, tuple and set in Python.
+A: list is Data Structure that stores same values. tuple is ordered Data structure that not be updated. set contents unique values
+
+Evaluation:
+**Score: 6/10**
+
+**Strengths:**
+
+* Soundarya correctly identified that lists and tuples are data structures that can store multiple values, and that tuples are ordered.
+* She also recognized that sets are used to store unique values.
+
+**Missing points or inaccuracies:**
+
+* Soundarya's definition of a list as a data structure that stores "same" values is unclear and implies that lists only store identical values, which is not accurate. Lists can store different values.
+* She did not explicitly state that lists are mutable, whereas tuples are immutable. This is a critical distinction between the two data structures.
+* Although she mentioned that tuples are "not be updated", she did not provide a clear explanation of what this means, such as that tuples are immutable.
+
+**Ideal answer summary:**
+
+"In Python, a list is a data structure that stores multiple values, allowing for insertion, deletion, and modification of elements. Tuples are also data structures that store multiple values, but they are ordered and immutable, meaning their contents cannot be changed once created. Sets, on the other hand, are an unordered collection of unique values, which eliminates duplicate values. Key differences include: lists are mutable, tuples are immutable, and sets only store unique values."
+
+**Additional feedback:**
+
+To improve, Soundarya should strive to provide more precise definitions and highlight the key differences between each data structure, including their mutability and ordering characteristics. Additionally, she should be prepared to provide examples and use cases to illustrate the distinctions between lists, tuples, and sets.
+
+======================================================================
+                  OVERALL ASSESSMENT
+======================================================================
+Based on the mock interview, I provide the following summary for Soundarya:
+
+**Overall Performance Rating:** 6/10
+
+**Key Strengths:**
+
+* Soundarya correctly identified the general characteristics of lists, tuples, and sets in Python.
+* She demonstrated a basic understanding of the differences between the three data structures.
+
+**Key Areas for Improvement:**
+
+* Soundarya's definitions and explanations were unclear and lacked precision, particularly in distinguishing between lists and tuples.
+* She did not explicitly state the mutability and immutability of lists and tuples, which is a critical aspect of their behavior.
+* Her answer lacked specific examples and use cases to illustrate the differences between the three data structures.
+
+**Actionable Study Recommendations:**
+
+1. **Improve definition and explanation skills**: Soundarya should focus on providing clear, concise, and accurate definitions of technical concepts. Practice summarizing key differences between similar concepts.
+2. **Emphasize mutability and immutability**: Make sure to explicitly state the mutability and immutability of lists and tuples, and provide examples to illustrate the consequences of these properties.
+3. **Use examples and use cases**: Soundarya should prepare examples and use cases to demonstrate the differences between lists, tuples, and sets. This will help her to better illustrate the implications of each data structure's characteristics.
+4. **Review key differences**: Make sure to review the key differences between lists, tuples, and sets, including their ordering and mutability characteristics.
+
+By addressing these areas, Soundarya can improve her technical interview skills and be better prepared to answer questions about Python data structures.

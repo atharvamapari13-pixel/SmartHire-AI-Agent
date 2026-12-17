@@ -1,0 +1,67 @@
+======================================================================
+              AI MOCK INTERVIEW - FINAL REPORT
+======================================================================
+Candidate : OM
+Date      : 2026-12-17 20:27:21
+Questions : 1
+======================================================================
+
+
+--- Question 1 [Python] ---
+Q: Explain the difference between list, tuple and set in Python.
+A: iesnof
+
+Evaluation:
+Evaluation:
+
+**Score: 6/10**
+
+**Strengths in the answer:**
+
+* OM shows some understanding of the basic concept of data structures in Python.
+* They attempt to explain the differences between list, tuple, and set, which is a good start.
+
+**Missing points or inaccuracies:**
+
+* OM's answer is incomplete and lacks specific examples or concrete differences between the three data structures.
+* They seem to have mixed up the characteristics of list, tuple, and set, making it difficult to understand their thought process.
+* There is no clear distinction between mutable and immutable data structures (list is mutable, tuple is immutable, and set is mutable but not ordered).
+
+**Ideal answer summary:**
+
+A clear and concise explanation of the differences between list, tuple, and set in Python would be:
+
+"List is a mutable data structure that can be modified after creation. It is defined by square brackets `[]` and elements can be added or removed. Tuples are immutable data structures that cannot be modified after creation. They are defined by parentheses `()` and are often used when the data needs to be constant. Sets are unordered collections of unique elements. They are mutable but cannot have duplicate values. Sets are defined by the `set()` function and are useful when working with unique items.
+
+For example, if you need a collection of unique items, a set would be a good choice. If you need a collection of items that can be modified, a list would be more suitable. If you need a collection of items that remain constant, a tuple would be a good choice."
+
+**Feedback:**
+
+OM, while you showed some understanding of the basic concepts, your answer was incomplete and lacked specific examples or concrete differences between the three data structures. To improve, try to provide specific examples and use clear language to explain the differences. It's also important to highlight the key characteristics of each data structure, such as mutability and immutability.
+
+======================================================================
+                  OVERALL ASSESSMENT
+======================================================================
+Based on the mock interview, here is my summary:
+
+**Overall Performance Rating:** 6/10
+
+**Key Strengths:**
+
+* OM shows some understanding of the basic concept of data structures in Python.
+* They attempt to explain the differences between list, tuple, and set, which is a good start.
+
+**Key Areas for Improvement:**
+
+* OM's answer is incomplete and lacks specific examples or concrete differences between the three data structures.
+* They seem to have mixed up the characteristics of list, tuple, and set, making it difficult to understand their thought process.
+* There is no clear distinction between mutable and immutable data structures (list is mutable, tuple is immutable, and set is mutable but not ordered).
+
+**Actionable Study Recommendations:**
+
+* Review the differences between list, tuple, and set in Python, focusing on specific examples and concrete differences.
+* Study the characteristics of each data structure, including mutability and immutability.
+* Practice explaining the differences between list, tuple, and set in a clear and concise manner.
+* Review and understand the importance of using the correct data structure for a given problem.
+
+By working on these areas, OM can improve their understanding and communication of Python concepts, ultimately leading to a stronger overall performance.

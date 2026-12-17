@@ -1,0 +1,170 @@
+======================================================================
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+Candidate : Atharva
+Date      : 2026-12-17 19:05:17
+Questions : 1
+======================================================================
+
+
+--- Question 1 [OOP] ---
+Q: Explain the four pillars of Object-Oriented Programming.
+A: Encapsulation
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+======================================================================
+                  OVERALL ASSESSMENT
+======================================================================
+Overall AI summary unavailable.
+================================================================
+          LLM CONNECTION ERROR
+================================================================
+Error details: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+
+Ollama or 'llama3' is not running properly.
+Please check the following points carefully:
+1. Ollama is installed properly
+2. 'llama3' model is downloaded (e.g., `ollama pull llama3`)
+3. Ollama server is running (`ollama serve`)
+4. Port 11434 is available (or OLLAMA_URL is configured)
+

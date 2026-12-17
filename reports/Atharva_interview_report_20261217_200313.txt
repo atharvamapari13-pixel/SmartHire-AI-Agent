@@ -1,0 +1,193 @@
+======================================================================
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+Candidate : Atharva
+Date      : 2026-12-17 20:01:39
+Questions : 1
+======================================================================
+
+
+--- Question 1 [Python] ---
+Q: Explain the difference between list, tuple and set in Python.
+A: A list is mutable and ordered, a tuple is immutable and ordered, and a set stores unique unordered elements.
+
+Evaluation:
+**Score: 8/10**
+
+**Strengths:**
+
+* Atharva correctly identified the main differences between list, tuple, and set in terms of mutability and order.
+* Their answer shows a good understanding of the basic properties of each data structure.
+
+**Missing points or inaccuracies:**
+
+* Atharva did not explicitly mention the impact of these differences on usage scenarios. For example, they did not highlight how lists are suitable for insertion, deletion, and modification of elements, while tuples are better suited for scenarios where the data is read-only.
+* The candidate's definition of a set as "storing unique unordered elements" is a good starting point, but it would be more accurate to say that a set is an unordered collection of unique elements, implying that sets do not maintain the order of elements.
+
+**Ideal answer summary:**
+
+A list is a mutable, ordered collection of elements, allowing for insertion, deletion, and modification of elements. A tuple is an immutable, ordered collection of elements, making it suitable for scenarios where the data is read-only. A set is an unordered collection of unique elements, providing a way to efficiently store and look up unique values.
+
+**Additional feedback:**
+
+To improve, Atharva could have provided more specific examples of how the differences between list, tuple, and set impact their usage scenarios. Additionally, they could have emphasized the importance of considering mutability and order when choosing the appropriate data structure for a problem.
+
+======================================================================
+                  OVERALL ASSESSMENT
+======================================================================
+Based on the mock interview, I would rate Atharva's overall performance as 7.5/10.
+
+**Key strengths:**
+
+* Atharva demonstrated a good understanding of the basic properties of list, tuple, and set in Python.
+* Their answer showed some insight into the differences between the three data structures.
+
+**Key areas for improvement:**
+
+* Atharva's answer was missing key details about the implications of the differences between list, tuple, and set on usage scenarios. They could have provided more specific examples to illustrate their points.
+* The candidate's definition of a set was incomplete and could have been more accurate.
+
+**Actionable study recommendations:**
+
+1. **Practice explaining complex concepts**: Atharva should focus on providing more specific examples and illustrations to support their answers. This will help them to convey their understanding more effectively.
+2. **Review the nuances of set data structure**: Atharva should review the definition of a set to ensure they understand its properties accurately. This will help them to provide a more comprehensive answer in the future.
+3. **Consider the impact of mutability and order on usage scenarios**: Atharva should think about how the differences between list, tuple, and set affect their usage scenarios. This will help them to provide more accurate and detailed answers.
+4. **Watch out for minor inaccuracies**: Atharva should double-check their answers for minor inaccuracies, ensuring that their responses are as accurate as possible.

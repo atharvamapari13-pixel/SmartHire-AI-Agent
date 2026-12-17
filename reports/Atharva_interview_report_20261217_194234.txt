@@ -1,0 +1,204 @@
+======================================================================
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+Candidate : Atharva
+Date      : 2026-12-17 19:40:38
+Questions : 1
+======================================================================
+
+
+--- Question 1 [Python] ---
+Q: Explain the difference between list, tuple and set in Python.
+A: list is Data Structure that stores same values. tuple is ordered Data structure that not be updated. set contents unique values
+
+Evaluation:
+Evaluation:
+
+**Score: 6/10**
+
+**Strengths:**
+
+* Atharva has a basic understanding of the differences between list, tuple, and set in Python.
+* He correctly identified that list and set store different types of values.
+* His description of tuple as an "ordered Data structure that cannot be updated" shows he has some grasp of tuple's immutability.
+
+**Missing points or inaccuracies:**
+
+* Atharva's definition of list as a "Data Structure that stores same values" is inaccurate. A list in Python can store any type of value, not just the same type.
+* He didn't mention anything about tuple's use as a mapping or a dictionary.
+* His description of set as a collection of "unique values" is a good start, but it's missing the key point that sets are unordered and do not preserve the order of elements.
+* There was no mention of the use cases or scenarios where one might choose to use each data structure.
+
+**Ideal answer summary:**
+
+A list in Python is a dynamic data structure that can store any type of value and can be updated. A tuple is an ordered, immutable data structure that can store any type of value and is often used as a mapping or dictionary. A set is an unordered, immutable collection of unique values that does not preserve the order of elements. The choice between these data structures depends on the specific requirements of the problem, such as whether you need to modify the data, preserve order, or ensure uniqueness.
+
+**Constructive feedback:**
+
+Atharva, your answer showed some understanding of the basics, but lacked depth and accuracy. To improve, I would suggest providing more specific examples of when you would use each data structure, and being more precise in your descriptions. For example, you could explain that lists are useful when you need to dynamically add or remove elements, whereas tuples are useful when you need to store a fixed set of data that shouldn't be changed. Remember to also highlight the key benefits and characteristics of each data structure, such as the importance of uniqueness in sets.
+
+======================================================================
+                  OVERALL ASSESSMENT
+======================================================================
+Based on the mock interview, I would summarize Atharva's performance as follows:
+
+**Overall performance rating:** 6/10
+
+**Key strengths:**
+
+* Atharva showed a basic understanding of the differences between list, tuple, and set in Python.
+* He correctly identified that list and set store different types of values.
+* His description of tuple as an "ordered Data structure that cannot be updated" showed he has some grasp of tuple's immutability.
+
+**Key areas for improvement:**
+
+* Atharva's definition of list as a "Data Structure that stores same values" was inaccurate. He needs to improve his understanding of list's capabilities and limitations.
+* He didn't mention anything about tuple's use as a mapping or a dictionary, which is an important aspect of tuple's functionality.
+* His description of set as a collection of "unique values" was a good start, but it lacked the key point that sets are unordered and do not preserve the order of elements.
+* There was no mention of the use cases or scenarios where one might choose to use each data structure, which is an important aspect of software development.
+
+**Actionable study recommendations:**
+
+* Review the basics of Python's data structures, including lists, tuples, and sets. Make sure to understand the characteristics and limitations of each.
+* Study the use cases and scenarios where each data structure is commonly used. This will help you understand the strengths and weaknesses of each data structure.
+* Practice explaining the differences between list, tuple, and set in Python, including their characteristics, use cases, and limitations.
+* Review tuple's use as a mapping or dictionary, and make sure you understand its implications for software development.
+* Review set's characteristics, including its orderlessness and uniqueness, and make sure you understand its implications for software development.

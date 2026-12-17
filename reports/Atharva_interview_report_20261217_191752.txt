@@ -1,0 +1,218 @@
+======================================================================
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+              AI MOCK INTERVIEW - FINAL REPORT
+=
+Candidate : Atharva
+Date      : 2026-12-17 19:17:50
+Questions : 7
+======================================================================
+
+
+--- Question 1 [Python] ---
+Q: Explain the difference between list, tuple and set in Python.
+A: list is Data Structure that stores same values. tuple is ordered Data structure that not be updated. set contents unique values
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+
+--- Question 2 [OOP] ---
+Q: Explain the four pillars of Object-Oriented Programming.
+A: Encpsulation, Abstraction, Inheritance, Polymorphism
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+
+--- Question 3 [Machine Learning] ---
+Q: What is the difference between supervised learning and unsupervised learning?
+A: supervised machine learning have depedent and independet variables, unsupervised machine learning only have Independet variables
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+
+--- Question 4 [Deep Learning] ---
+Q: What is the role of activation functions in neural networks?
+A: An activation function is a mathematical function applied to the output of each neuron. It decides how strongly the neuron "fires" and passes that signal to the next layer.
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+
+--- Question 5 [Transformer] ---
+Q: Explain the self-attention mechanism in Transformer.
+A: Self-attention lets each word (token) in a sentence look at every other word in the same sentence and decide how much each one matters for understanding it.
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+
+--- Question 6 [LLM] ---
+Q: What is a Large Language Model?
+A: A Large Language Model (LLM) is a deep learning model, usually based on the Transformer architecture, that is trained on huge amounts of text to understand and generate human language.
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+
+--- Question 7 [AI Agent] ---
+Q: What is an AI Agent and how is it different from a chatbot?
+A: An AI agent is a system that uses an LLM as its "brain" to pursue a goal on its own. It plans steps, uses tools, observes the results, and keeps going until the task is done. A chatbot is a conversational program that mainly replies to your messages, one turn at a time.
+
+Evaluation:
+Evaluation unavailable (LLM connection failed).
+
+======================================================================
+                  OVERALL ASSESSMENT
+======================================================================
+Overall AI summary unavailable.
+================================================================
+          LLM CONNECTION ERROR
+================================================================
+Error details: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+
+Ollama or 'llama3' is not running properly.
+Please check the following points carefully:
+1. Ollama is installed properly
+2. 'llama3' model is downloaded (e.g., `ollama pull llama3`)
+3. Ollama server is running (`ollama serve`)
+4. Port 11434 is available (or OLLAMA_URL is configured)
+
