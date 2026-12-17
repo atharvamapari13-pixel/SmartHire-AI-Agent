@@ -2,6 +2,8 @@
 
 SmartHire is a local-first, adaptive technical mock interview platform powered by **Ollama (Llama 3)**. It supports both a **Streamlit web interface** and an **interactive CLI**, evaluates answers using **structured JSON scoring (`0–10`)**, triggers **adaptive follow-up questions** when answers are weak, and exports a downloadable **PDF scorecard** and text report.
 
+> **Author:** Atharva Mapari · **License:** MIT
+
 ---
 
 ## Demo
@@ -58,7 +60,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-Smart Hire/
+SmartHire-AI-Agent/
 ├── app.py                  # Streamlit web front end with PDF/TXT download
 ├── main.py                 # Interactive CLI entry point
 ├── interview_agent.py      # MockInterviewAgent (JSON scoring, adaptive follow-ups, summaries)
@@ -67,6 +69,7 @@ Smart Hire/
 ├── report_generator.py     # Collision-safe TXT archival & styled ReportLab PDF export
 ├── test_smart_hire.py      # Unit & Streamlit AppTest suite
 ├── requirements.txt        # Python dependencies
+├── LICENSE                 # MIT License
 ├── docs/                   # Architecture diagram, screenshots, and demo GIF
 └── reports/                # Saved CLI TXT/PDF interview reports
 ```
@@ -77,16 +80,18 @@ Smart Hire/
 
 ### 1. Prerequisites
 - Python 3.10+
-- [Ollama](https://ollama.com/) installed and running locally with the `llama3` model:
+- [Ollama](https://ollama.com/download) installed and running locally with the `llama3` model:
 
 ```bash
 ollama pull llama3
 ollama serve
 ```
 
-### 2. Install Dependencies
+### 2. Clone & Install Dependencies
 
 ```bash
+git clone https://github.com/atharvamapari13-pixel/SmartHire-AI-Agent.git
+cd SmartHire-AI-Agent
 pip install -r requirements.txt
 ```
 
@@ -118,3 +123,15 @@ python -m unittest -v test_smart_hire.py
 ```
 
 The test suite verifies question streaming, Ollama JSON parsing & error handling, `0–10` scoring, adaptive follow-up triggers, PDF/TXT report generation, CLI navigation, and end-to-end Streamlit `AppTest` flows.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Author
+
+**Atharva Mapari**  
+MCA Student · Applied ML & Software Projects  
+GitHub: [@atharvamapari13-pixel](https://github.com/atharvamapari13-pixel)
